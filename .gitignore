@@ -1,0 +1,19 @@
+# 无关草稿与临时文件（不进入公开仓库）
+nexus_seen_teams.json
+scratch_disc19820.html
+.tmp-tool-results/
+厦门配镜眼镜店调研报告.md
+小红书-顶会论文写作Skill-发布草稿.md
+赣州驿站两站电话核实清单.md
+黑客松组队申请话术.md
+
+# 工作底稿缓存（原始 README 快照，正式交付只保留来源链接）
+**/.sources/
+
+# Python / 编辑器缓存
+**/__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+.idea/
+.vscode/
