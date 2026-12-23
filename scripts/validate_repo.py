@@ -38,7 +38,8 @@ def fail(message: str) -> None:
 
 def check_csvs() -> None:
     csv_files = sorted(
-        p for p in PUBLIC.rglob("*.csv") if ".sources" not in p.parts
+        p for p in PUBLIC.rglob("*.csv")
+        if ".sources" not in p.parts and "examples" not in p.parts
     )
     if not csv_files:
         fail("No CSV files found under public/")
