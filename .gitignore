@@ -10,6 +10,12 @@ scratch_disc19820.html
 # 工作底稿缓存（原始 README 快照，正式交付只保留来源链接）
 **/.sources/
 
+# 私密环境变量：只跟踪 private/.env.example，真实 .env 不入库
+private/.env
+private/.env.local
+**/.env
+!**/.env.example
+
 # Python / 编辑器缓存
 **/__pycache__/
 *.pyc
