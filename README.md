@@ -45,7 +45,8 @@
 ├── .github/workflows/validate.yml # 公开仓库运行的最小校验工作流
 ├── public/                       # 可公开内容
 │   ├── README.md                 # 公开目录索引与合规口径
-│   ├── monetization/              # 最终变现方案（机会 / 计划 / 工具决策 / 结构 / 摘要表 / 仓库骨架模板）
+│   ├── monetization/             # 最终变现方案（机会 / 计划 / 工具决策 / 结构 / 摘要表 / 仓库骨架模板）
+│   ├── content/lead-generation/   # 接单获客内容包：小红书笔记、抖音脚本、主页简介、私信话术（脱敏示例）
 │   ├── growth-case-library/      # 第一批：营销案例库与复盘模板（支撑）
 │   ├── opportunities/            # 第二批：机会评分、排序与来源索引（支撑）
 │   └── tools-automation/         # 第三批：工具评估、搭建文档与机会映射（支撑）
@@ -78,4 +79,5 @@
 | 机会评分 | 8 个方向四维排序、Top3 详情、7 天初稿、合规排除清单 | [opportunities/](public/opportunities/README.md) |
 | 工具评估 | 6 个工具的可运行性、依赖、免费额度、最小落地路径与工作台方案 | [tools-automation/](public/tools-automation/README.md) |
 | 变现摘要表 | 三机会 CSV，可导入 Excel / Notion | [monetization/data/monetization.csv](public/monetization/data/monetization.csv) |
+| 获客内容包 | 小红书笔记 ×3、抖音脚本 ×2、主页简介、私信承接话术（脱敏示例） | [content/lead-generation/](public/content/lead-generation/README.md) |
 | 私密预留 | 占位说明与环境变量样例（无真实数据） | [private/](private/README.md) |
